@@ -1,0 +1,1 @@
+console.log('THIS IS NEW JAVA SCRIPT GIT CODING');
